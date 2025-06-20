@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1e1e2f, #303050);
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.mode-selector {
+    margin-bottom: 10px;
+}
+
+.mode-btn {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    background: #555;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.mode-btn.selected {
+    background-color: #f39c12;
+}
+
+.emoji-picker span {
+    font-size: 24px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.emoji-picker .selected {
+    border: 2px solid #fff;
+    border-radius: 5px;
+}
+
+#game-container {
+    width: 600px;
+    height: 400px;
+    background-color: #2c2c3e;
+    margin: 20px auto;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #555;
+}
+
+#target {
+    font-size: 2.5rem;
+    position: absolute;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#target:hover {
+    transform: scale(1.2);
+}
+
+.point-float {
+    position: absolute;
+    font-weight: bold;
+    font-size: 18px;
+    color: #0f0;
+    pointer-events: none;
+    animation: floatUp 0.8s ease-out forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+}
+
+#game-over {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    font-size: 2rem;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    z-index: 10;
+}
+
+#game-over button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#turn-popup {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 2rem;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+}
